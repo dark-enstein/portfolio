@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- screen background -->
+  <rect x="1" y="1" width="30" height="30" rx="3" fill="#0d1117"/>
+  <!-- thin border -->
+  <rect x="1" y="1" width="30" height="30" rx="3" fill="none" stroke="#3f6a99" stroke-width="1.5"/>
+  <!-- prompt top-left -->
+  <text x="4" y="12" font-family="monospace" font-size="7" fill="#7aa2f7">&#62;_</text>
+</svg>
